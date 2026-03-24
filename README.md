@@ -46,5 +46,6 @@ Samples
 
 [The Professional | First Single from the 愚 O か T 悲 A な K 馬 U 鹿 Album](https://www.youtube.com/watch?v=DL77ABvgmuY)
 
+## Links
 
-	
+[![Hypercommit](https://img.shields.io/badge/Hypercommit-DB2475)](https://hypercommit.com/ronovoronove)
